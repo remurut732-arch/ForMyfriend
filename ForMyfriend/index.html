@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>For You ❤️</h1>
+    <button id="musicButton">♫ Включить музыку</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="heart">❤️</div>
+      <h2>Для самой особенной</h2>
+      <p>Я создал кое-что особенное, просто чтобы подарить тебе немного хорошего настроения.</p>
+    </section>
+
+    <section class="gallery">
+      <h2>Наши воспоминания 📸</h2>
+      <div class="photos">
+        <img src="images/photo1.jpg" alt="Фото 1">
+        <img src="images/photo2.jpg" alt="Фото 2">
+        <img src="images/photo3.jpg" alt="Фото 3">
+      </div>
+    </section>
+
+    <section class="letter-section">
+      <h2>Небольшое послание 💌</h2>
+      <button id="letterButton">Открыть письмо</button>
+      <div id="letter" class="letter hidden">
+        <h3>Для тебя ♡</h3>
+        <p>
+          Ты очень хороший человек, и я рад, что мы знакомы.
+          Желаю тебе побольше счастливых моментов,
+          искренних улыбок и исполнения самых заветных желаний.
+          Никогда не забывай, насколько ты замечательная!
+        </p>
+        <p>С теплом и уважением ❤️</p>
+      </div>
+    </section>
+  </main>
+
+  <audio id="music" src="music/утро(дайтетанк)-зинур .mp3" loop></audio>
+  <div id="viewer" class="viewer hidden">
+    <img id="largePhoto" src="" alt="Увеличенное фото">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
